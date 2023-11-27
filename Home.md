@@ -3,7 +3,7 @@ Welcome to the synthea_shiny wiki!
 In this project we want to focus on:
 * a shiny app version of a data visualisation
 * improving Synthea as open source software contributors
-* generating synethetic sets for different diseases, including making Synthetic sets for OMOP conversion
+* generating synethetic sets for different diseases, including making Synthetic sets for OMOP conversion (ie. we will create our own data)
 * The idea is to combine to do a Shiny / synthetic cancer dataset project.
 
 1. Overview
