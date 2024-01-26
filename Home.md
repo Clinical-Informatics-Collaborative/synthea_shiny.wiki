@@ -8,3 +8,4 @@ In this project we want to focus on:
 
 1. Overview
 2. [Onboarding for WEHI students](Onboarding)
+3. Overview of our Clinical Dashboard Project
