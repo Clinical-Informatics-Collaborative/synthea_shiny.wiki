@@ -46,8 +46,7 @@ o	Test using kaplan meier curves
 -	Comparing the effectiveness of medications/treatments for cancer patients.
 -	Association between demographic data of a population with cancer disease.
 
-**Week #4 updates
-**
+**Week #4 updates**
 
 Peng:  This week I mainly selected lung cancer from the TCGA data portal (https://portal.gdc.cancer.gov/) provided by Siavash last week and tried to export some data and create visualizations through Rshiny. Technical notes I have uploaded. The technical notes have been uploaded in another doc.
  
