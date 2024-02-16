@@ -6,4 +6,4 @@ Due to the sensitive nature of medical information, Synthea offers a safe and et
 * [Python](https://github.com/Clinical-Informatics-Collaborative/synthea_shiny/wiki/Python):
 Chosen for its versatility and extensive libraries for data manipulation and preprocessing. Python facilitated the preprocessing of the generated data, including adding necessary columns, allocating patients to suburbs, and preparing the dataset for visualization.
 
-* RShiny: A web application framework in R that enables us to develop dynamic and user-friendly visualizations of our data. RShiny allowed us to build interactive dashboards and maps to present our findings effectively to stakeholders and end-users.
+* [RShiny](https://github.com/Clinical-Informatics-Collaborative/synthea_shiny/wiki/Shiny): A web application framework in R that enables us to develop dynamic and user-friendly visualizations of our data. RShiny allowed us to build interactive dashboards and maps to present our findings effectively to stakeholders and end-users.
