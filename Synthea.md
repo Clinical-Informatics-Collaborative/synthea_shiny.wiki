@@ -1,0 +1,1 @@
+[A step by step guide to running Synthea](https://github.com/synthetichealth/synthea)
