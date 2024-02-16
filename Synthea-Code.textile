@@ -1,0 +1,4 @@
+Using basic setup:
+
+cd /Users/vaniatjanggra/downloads 
+java -jar synthea-with-dependencies.jar -p 2000 -m *cancer -k keep.json --exporter.fhir.export=false --exporter.csv.export=true 
