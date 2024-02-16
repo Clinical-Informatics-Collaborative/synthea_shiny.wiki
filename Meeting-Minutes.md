@@ -159,6 +159,7 @@ Vania:
 -	Produced heatmap of suburbs in Melbourne and the ratio of low-income range using Xuan’s code on git while adding healthcare coverage to the suburb info
 
 **Week9**
+
 Meeting Notes from Rowland:
 -	build on what you have got
 -	clean up wiki
@@ -172,8 +173,7 @@ Yuan:
 Vania:
 -	Submitted a user request access for RedCap for everyone.
 
-**Weekly Updates #11
-**
+**Weekly Updates #11**
 
 Next week:
 -	Discuss next week’s final presentation together and finish the slides.
