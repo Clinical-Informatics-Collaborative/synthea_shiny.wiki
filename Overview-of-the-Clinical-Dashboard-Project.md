@@ -39,7 +39,7 @@ Data will then be pre-processed so that it’s ready for further analysis.
 
 After we have visualized the different factors, we can gather our findings and draw conclusions from our analysis. 
 
-**Steps we can take to build upon a more complex project: **
+**Steps we can take to build upon a more complex project:**
 
 When we have successfully done these steps, we can take a bigger step and make our project more complex to continuously improve our analysis. Some ideas for this could involve: 
 
