@@ -6,7 +6,7 @@ With lung cancer being one of the leading causes of cancer-related deaths around
 
 **Data Source:**
 
-We will first obtain data from a more accessible platform, such as the TCGA https://portal.gdc.cancer.gov/projects/CGCI-HTMCP-LC (update this link later) 
+We will first obtain data from a more accessible platform, such as the TCGA https://portal.gdc.cancer.gov/projects/CGCI-HTMCP-LC
 Later, when we have gotten used to the bits of this project, we can do this in a more complex scale by obtaining data from redcap, or even generating them ourselves by synthea. 
  
 
