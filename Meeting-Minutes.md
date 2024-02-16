@@ -1,4 +1,5 @@
 **Week 1 (21/11/2023)**
+
 Peng Li:
 a.	Everyone has finished the required courses on Workday.
             We have met as a team and know each other.
