@@ -1,0 +1,1 @@
+After generating data using Synthea, we transitioned to Python to prepare the data for visualization. We modified the code from [here](https://github.com/Clinical-Informatics-Collaborative/socio-economic-data/blob/main/Shiny%20Dashboard/generate-fake-data.ipynb)
