@@ -1,23 +1,23 @@
-**Project Overview: **
+**Project Overview:**
 
 Our main plan is to analyse the survival rate of patients suffering from lung cancer in Australia. 
 
 With lung cancer being one of the leading causes of cancer-related deaths around the world, especially with its late-stage diagnoses and limited treatment options, we would like to investigate the survival rate of lung cancer patients. The analysis we gain from this could potentially contribute valuable data for public health planning, treatment development, or overall awareness of lung cancer. 
 
-**Data Source:  **
+**Data Source:**
 
 We will first obtain data from a more accessible platform, such as the TCGA https://portal.gdc.cancer.gov/projects/CGCI-HTMCP-LC (update this link later) 
 Later, when we have gotten used to the bits of this project, we can do this in a more complex scale by obtaining data from redcap, or even generating them ourselves by synthea. 
  
 
-**Data Transformation:  **
+**Data Transformation:**
 
 Data will then be pre-processed so that it’s ready for further analysis. 
 This can be done using python or excel if the file is in the form of csv 
 We can also use OMOP for more complexities 
  
 
-**Data Visualization: **
+**Data Visualization:**
 
 The curated data will now be visualized using R Shiny. 
 Some analysis we will investigate: 
@@ -35,7 +35,7 @@ We will make use of Kaplan-Meier curves as it is commonly used to analyse surviv
 Options of other platforms we might use to develop our visualizations are Python, Tableau, PowerBI 
  
 
-**Data Analysis:  **
+**Data Analysis:**
 
 After we have visualized the different factors, we can gather our findings and draw conclusions from our analysis. 
 Steps we can take to build upon a more complex project: 
