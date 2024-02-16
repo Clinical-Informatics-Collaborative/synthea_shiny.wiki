@@ -34,6 +34,7 @@ Vania:
 -	Need to learn how to use shiny and synthea for our project
 
 **Week 3**
+
 Peng, Yuan, Vania: brainstormed plans for our project.
 
 List of our ideas for the project:
