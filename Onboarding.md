@@ -3,3 +3,5 @@
 3. [Read up about Synthea](https://github.com/synthetichealth/synthea)
 4. [Read up about generating synthetic data for a disease based on the article "Synthetic Data Generation by Artificial Intelligence to Accelerate Research and Precision Medicine in Hematology"](https://pubmed.ncbi.nlm.nih.gov/37390377/)
 5. [Read up about preprocessing using Python](https://medium.com/@abonia/data-preprocessing-in-python-1f90d95d44f4)
+6. [Look at our final presentation]
+7. [Read our one page summary report]
