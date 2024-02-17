@@ -3,5 +3,5 @@
 3. [Read up about Synthea](https://github.com/synthetichealth/synthea)
 4. [Read up about generating synthetic data for a disease based on the article "Synthetic Data Generation by Artificial Intelligence to Accelerate Research and Precision Medicine in Hematology"](https://pubmed.ncbi.nlm.nih.gov/37390377/)
 5. [Read up about preprocessing using Python](https://medium.com/@abonia/data-preprocessing-in-python-1f90d95d44f4)
-6. [Look at our final presentation]
-7. [Read our one page summary report]
+6. [Look at our final presentation](https://wehieduau.sharepoint.com/:p:/r/sites/StudentInternGroupatWEHI/_layouts/15/Doc.aspx?sourcedoc=%7B589026F7-1E73-4FAB-B4D2-90B2F35C02F1%7D&file=Final%20Presentation%20.pptx&action=edit&mobileredirect=true)
+7. [Read our one page summary report](https://wehieduau.sharepoint.com/:w:/r/sites/StudentInternGroupatWEHI/_layouts/15/Doc.aspx?sourcedoc=%7B4E1737F1-A04F-491E-808E-F8D060D0DD9D%7D&file=RCP%20Student%20Internship%20Program%20Summary.docx&action=default&mobileredirect=true)
