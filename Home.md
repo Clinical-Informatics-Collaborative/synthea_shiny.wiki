@@ -9,6 +9,6 @@ In this project we want to focus on:
 1. Overview
 2. [Onboarding for WEHI students](Onboarding)
 3. [Overview of our Clinical Dashboard Project](https://github.com/Clinical-Informatics-Collaborative/synthea_shiny/wiki/Overview-of-the-Clinical-Dashboard-Project)
-4. [Softwares we Used](https://github.com/Clinical-Informatics-Collaborative/synthea_shiny/wiki/Softwares-we-Used)
+4. [Softwares Used](https://github.com/Clinical-Informatics-Collaborative/synthea_shiny/wiki/Softwares-we-Used)
 5. [Technical Notes](https://github.com/Clinical-Informatics-Collaborative/synthea_shiny.git)
 6. [Meeting Minutes](https://github.com/Clinical-Informatics-Collaborative/synthea_shiny/wiki/Meeting-Minutes)
